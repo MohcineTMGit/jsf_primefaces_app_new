@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:p="http://primefaces.org/ui">
+
+<h:body>
+    <h:form>
+        <p:panel header="Connexion">
+            <p:messages autoUpdate="true" />
+
+            <p:inputText value="#{loginBean.username}" placeholder="Login" />
+            <p:password value="#{loginBean.password}" placeholder="Mot de passe" />
+
+            <p:commandButton value="Se connecter"
+                             action="#{loginBean.login}"
+                             update=":mainForm:centerPanel :mainForm" />
+        </p:panel>
+    </h:form>
+</h:body>
+</html>
